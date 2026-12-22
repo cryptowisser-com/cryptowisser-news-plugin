@@ -1,5 +1,7 @@
 # Cryptowisser News
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-cryptowisser-com-cryptowisser-news-plugin-278c2f97/badge.svg)](https://www.tensorblock.co/mcp/servers/github-cryptowisser-com-cryptowisser-news-plugin-278c2f97)
+
 Crypto news from [Cryptowisser](https://www.cryptowisser.com), an independent crypto newsroom, inside your AI assistant. Ask about crypto in plain language and get answers built on Cryptowisser's latest reporting, with news cards and links to the full stories.
 
 It's a free, public, read-only remote MCP server. No account, API key or sign-in is needed.
